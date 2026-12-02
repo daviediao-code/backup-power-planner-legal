@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy - Backup Power Planner</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    line-height: 1.65;
+    color: #1b2a22;
+    background: #f4f7f5;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 48px 24px 72px; }
+  header { display: flex; align-items: center; gap: 16px; margin-bottom: 8px; }
+  .badge {
+    width: 56px; height: 56px; border-radius: 14px; background: #12703f;
+    display: flex; align-items: center; justify-content: center; flex: 0 0 auto;
+  }
+  .badge svg { width: 34px; height: 34px; fill: #ffffff; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0; }
+  .meta { color: #5c6b62; font-size: 14px; margin: 4px 0 28px; }
+  .card {
+    background: #ffffff; border: 1px solid #e0e8e3; border-radius: 16px;
+    padding: 28px 30px; box-shadow: 0 1px 2px rgba(18, 112, 63, .06);
+  }
+  h2 { font-size: 18px; margin: 30px 0 10px; color: #0d5a32; }
+  h2:first-of-type { margin-top: 0; }
+  p, li { font-size: 15.5px; }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+  a { color: #12703f; }
+  code { background: #eef4f0; border-radius: 4px; padding: 1px 5px; font-size: 14px; }
+  .summary {
+    background: #eaf5ee; border-left: 4px solid #12703f; border-radius: 8px;
+    padding: 14px 18px; margin: 0 0 26px; font-size: 15.5px;
+  }
+  footer { margin-top: 28px; color: #5c6b62; font-size: 13.5px; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #0f1512; color: #e6efe9; }
+    .card { background: #161e1a; border-color: #26332c; }
+    h2 { color: #7fd3a3; }
+    .summary { background: #17281f; }
+    code { background: #22302a; }
+    .meta, footer { color: #9aab9f; }
+    a { color: #7fd3a3; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="badge" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><path d="M12 2.2 2.4 10.4h2.9v10.2h5.2v-6.2h2.9v6.2h5.2V10.4h2.9L12 2.2zm1.6 4.6-4.9 7h2.6l-1 4.9 4.9-7.1h-2.6l1-4.8z"/></svg>
+    </div>
+    <div>
+      <h1>Privacy Policy</h1>
+      <div class="meta">Backup Power Planner &middot; AstraCore Studio &middot; Last updated 2 December 2026</div>
+    </div>
+  </header>
+
+  <div class="card">
+    <p class="summary"><strong>Summary.</strong> Backup Power Planner is an offline app. It does not
+    collect, transmit, sell or share personal data. All of your projects, appliances,
+    settings and reports stay on your device unless you explicitly export or share them.</p>
+
+    <h2>What the app stores</h2>
+    <p>The app stores the following on your device only:</p>
+    <ul>
+      <li>Projects, battery, solar and inverter settings, and appliance entries you create.</li>
+      <li>App settings such as theme, units, currency and electricity rate.</li>
+      <li>The last backup timestamp.</li>
+    </ul>
+    <p>This data is held in a local database and local preferences. It is never uploaded
+    to the developer or any third party.</p>
+
+    <h2>Permissions</h2>
+    <p>The app declares <code>com.android.vending.BILLING</code>, which is required for the
+    optional Google Play purchase. It does not request location, camera, microphone,
+    contacts, storage or advertising permissions.</p>
+    <p>The official Google Play Billing 8.x library (and its bundled transport component)
+    contributes the standard <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code>
+    permissions to the merged manifest so it can verify purchases with Google Play. The
+    app's own code makes no network requests; there is no analytics, advertising or
+    crash-reporting SDK. On a device with no connectivity, every feature except the
+    optional purchase works normally.</p>
+
+    <h2>Purchases</h2>
+    <p>The optional Pro upgrade is a one-time purchase processed by <strong>Google Play</strong>.
+    The app receives only the purchase state (owned / not owned). It never sees your
+    payment details. Google's handling of payment data is governed by the
+    <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.</p>
+
+    <h2>Backups and reports</h2>
+    <p>Backups and PDF reports are created only when you tap the corresponding button. You
+    choose the destination through the Android system file picker. The app does not copy
+    them anywhere on its own.</p>
+
+    <h2>Analytics and advertising</h2>
+    <p>There are no analytics SDKs, crash reporters, advertising networks or tracking
+    pixels in the app.</p>
+
+    <h2>Children</h2>
+    <p>The app is a general-purpose planning tool and is not directed at children. It
+    collects no personal data from anyone.</p>
+
+    <h2>Data deletion</h2>
+    <p>Uninstalling the app removes its local database and preferences. You can also delete
+    individual projects inside the app, or clear all app data from Android Settings.</p>
+
+    <h2>Changes</h2>
+    <p>If this policy changes, the updated version will be published with the app.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about this policy: <a href="mailto:daviediao@gmail.com">daviediao@gmail.com</a></p>
+  </div>
+
+  <footer>Backup Power Planner is published by AstraCore Studio. This page is the official
+  privacy policy referenced by the Google Play store listing.</footer>
+</div>
+</body>
+</html>
